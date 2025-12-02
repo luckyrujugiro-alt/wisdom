@@ -1,0 +1,2 @@
+# wisdom
+my first website
